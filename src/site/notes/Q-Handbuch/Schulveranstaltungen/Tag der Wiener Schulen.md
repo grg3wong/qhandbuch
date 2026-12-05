@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/tag-der-wiener-schulen/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/tag-der-wiener-schulen/","dg-note-properties":{}}
 ---
 
 Termin Anfang Oktober durch die Bildungsdirektion vorgegeben

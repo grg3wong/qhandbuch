@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/kv/klassensprecher/"}
+{"dg-publish":true,"permalink":"/q-handbuch/kv/klassensprecher/","dg-note-properties":{}}
 ---
 
 Wahl innerhalb der ersten 5 Wochen des Schuljahres

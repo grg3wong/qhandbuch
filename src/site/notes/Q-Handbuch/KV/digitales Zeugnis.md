@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/kv/digitales-zeugnis/"}
+{"dg-publish":true,"permalink":"/q-handbuch/kv/digitales-zeugnis/","dg-note-properties":{}}
 ---
 
 ab SS26 

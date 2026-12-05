@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/technik/raeume/klassenraeume-mit-beamer/"}
+{"dg-publish":true,"permalink":"/q-handbuch/technik/raeume/klassenraeume-mit-beamer/","dg-note-properties":{}}
 ---
 
 Stand 23.9.
@@ -23,5 +23,5 @@ Stand 23.9.
 | R315                     | 32                       |
 | R314                     | 26                       |
 | R316                     | 26                       |
-| [CHS](Chemiesaal-Beamer.md) |                          |
+| [[Q-Handbuch/Technik/Räume/Chemiesaal-Beamer\|CHS]] |                          |
 | Turm                     | 20                       |

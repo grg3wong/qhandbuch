@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/technik/raeume/chemiesaal-beamer/"}
+{"dg-publish":true,"permalink":"/q-handbuch/technik/raeume/chemiesaal-beamer/","dg-note-properties":{}}
 ---
 
 

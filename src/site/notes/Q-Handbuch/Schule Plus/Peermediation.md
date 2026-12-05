@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schule-plus/peermediation/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schule-plus/peermediation/","dg-note-properties":{}}
 ---
 
 ##### Prozessverantwortlich:

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/edu-suite/edu-flow/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/edu-suite/edu-flow/","dg-note-properties":{}}
 ---
 
 = ein elektronisches System für Formulare und Elterninformationen

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/unterricht-und-pausen/ta-be-hag/"}
+{"dg-publish":true,"permalink":"/q-handbuch/unterricht-und-pausen/ta-be-hag/","dg-note-properties":{}}
 ---
 
 Protokoll vom 14.10.2024

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/e-squirrel/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/e-squirrel/","dg-note-properties":{}}
 ---
 
 - Testbetrieb mit der All-inklusiv-Lizenz bis 31.08.2026

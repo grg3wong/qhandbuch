@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/edu-suite/edu-pay/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/edu-suite/edu-pay/","dg-note-properties":{}}
 ---
 
 offizielles edu.PAY-Wiki auf https://edusuite.at/Wiki/doku.php?id=edupay:start
 # Anmelden
 Login mit Microsoft-Account auf https://edusuite.at/portal 
-   ![Pasted image 20260923184507.png|327](/img/user/0%20Bilder/Pasted%20image%2020260923184507.png)
+   ![Pasted image 20260923184507.png\|327](/img/user/0%20Bilder/Pasted%20image%2020260923184507.png)
 # Verwaltung
    ![Pasted image 20260923184518.png](/img/user/0%20Bilder/Pasted%20image%2020260923184518.png)
 2. Zahlungslisten sehen oder "[[Q-Handbuch/Software und Web/edu.SUITE/edu.PAY#Neue Zahlung erstellen\|+Neu]]" erstellen

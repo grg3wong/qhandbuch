@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/onboarding/"}
+{"dg-publish":true,"permalink":"/q-handbuch/onboarding/","dg-note-properties":{}}
 ---
 
 ergänzend zur https://www.grg3.at/hausordnung/

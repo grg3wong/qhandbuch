@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/prozess-vermisst/"}
+{"dg-publish":true,"permalink":"/q-handbuch/prozess-vermisst/","dg-note-properties":{}}
 ---
 
 Falls du eine Beschreibung eines Prozess hast, diese gerne an Valentin senden.

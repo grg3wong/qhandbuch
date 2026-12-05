@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/teachers-direct/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/teachers-direct/","dg-note-properties":{}}
 ---
 
 über https://teachersdirect.bildung.gv.at oder das Bildungsportal

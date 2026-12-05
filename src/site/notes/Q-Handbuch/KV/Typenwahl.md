@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/kv/typenwahl/"}
+{"dg-publish":true,"permalink":"/q-handbuch/kv/typenwahl/","dg-note-properties":{}}
 ---
 
 ##### Prozessverantwortliche 

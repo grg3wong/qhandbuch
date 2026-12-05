@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/sokrates/fruehwarnung-in-sokrates-erstellen/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/sokrates/fruehwarnung-in-sokrates-erstellen/","dg-note-properties":{}}
 ---
 
 1. Beurteilung
@@ -13,6 +13,7 @@
 9. Zuordnen
 10. Zurück
 11. Drucken
+nun [[Q-Handbuch/Software und Web/edu.SUITE/Frühwarnungen in EduFLOW aussenden\|Frühwarnungen in EduFLOW aussenden]]
 
 ![Frühwarnung_Sokrates_1.png](/img/user/0%20Bilder/Fr%C3%BChwarnung_Sokrates_1.png)
 

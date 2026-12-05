@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/kv/kv-religion-schulnachricht/"}
+{"dg-publish":true,"permalink":"/q-handbuch/kv/kv-religion-schulnachricht/","dg-note-properties":{}}
 ---
 
 - Alle Schüler/innen haben in der Fachwahl den Pflichtgegenstand Religion

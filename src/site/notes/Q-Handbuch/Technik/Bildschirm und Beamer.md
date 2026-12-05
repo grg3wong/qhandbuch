@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/technik/bildschirm-und-beamer/"}
+{"dg-publish":true,"permalink":"/q-handbuch/technik/bildschirm-und-beamer/","dg-note-properties":{}}
 ---
 
 Falls kein Bild am PC-Bildschirm angezeigt wird:

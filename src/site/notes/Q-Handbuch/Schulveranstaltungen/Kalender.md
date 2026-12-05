@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/kalender/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/kalender/","dg-note-properties":{}}
 ---
 
 Es gibt einen [Google-Kalender](https://calendar.google.com/calendar/embed?src=n8g2gor34v6pac45038afmmtpk%40group.calendar.google.com&ctz=Europe%2FVienna) zum Abonnieren. [ical](https://calendar.google.com/calendar/ical/n8g2gor34v6pac45038afmmtpk%40group.calendar.google.com/public/basic.ics)

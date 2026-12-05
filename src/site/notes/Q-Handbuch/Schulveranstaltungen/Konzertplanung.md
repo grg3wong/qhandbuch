@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/konzertplanung/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/konzertplanung/","dg-note-properties":{}}
 ---
 
 [[Q-Handbuch/Q-Handbuch\|Q-Handbuch]]

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/edu-suite/kontrolle-der-stammdaten-in-edu-flow/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/edu-suite/kontrolle-der-stammdaten-in-edu-flow/","dg-note-properties":{}}
 ---
 
 

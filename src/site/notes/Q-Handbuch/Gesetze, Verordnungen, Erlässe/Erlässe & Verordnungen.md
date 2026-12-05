@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/gesetze-verordnungen-erlaesse/erlaesse-and-verordnungen/"}
+{"dg-publish":true,"permalink":"/q-handbuch/gesetze-verordnungen-erlaesse/erlaesse-and-verordnungen/","dg-note-properties":{}}
 ---
 
 - Grundsatzerlass Medienbildung

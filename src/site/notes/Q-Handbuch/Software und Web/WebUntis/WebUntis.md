@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/web-untis/web-untis/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/web-untis/web-untis/","dg-note-properties":{}}
 ---
 
 #### Verantwortliche Person

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/gesundheit-krankheit-abwesenheit/ausgangsmeldung/"}
+{"dg-publish":true,"permalink":"/q-handbuch/gesundheit-krankheit-abwesenheit/ausgangsmeldung/","dg-note-properties":{}}
 ---
 
 nur in Freistunden (nicht in Pausen) für die Oberstufe  

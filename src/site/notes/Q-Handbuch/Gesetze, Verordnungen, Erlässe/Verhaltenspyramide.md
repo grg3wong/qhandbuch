@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/gesetze-verordnungen-erlaesse/verhaltenspyramide/"}
+{"dg-publish":true,"permalink":"/q-handbuch/gesetze-verordnungen-erlaesse/verhaltenspyramide/","dg-note-properties":{}}
 ---
 
 #### Prozessverantwortliche:

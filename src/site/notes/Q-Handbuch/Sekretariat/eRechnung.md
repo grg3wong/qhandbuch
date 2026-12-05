@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/sekretariat/e-rechnung/"}
+{"dg-publish":true,"permalink":"/q-handbuch/sekretariat/e-rechnung/","dg-note-properties":{}}
 ---
 
 Welche Informationen brauche ich für eine eRechnung?  

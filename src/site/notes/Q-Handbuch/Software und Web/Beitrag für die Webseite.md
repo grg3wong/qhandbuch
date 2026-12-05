@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/beitrag-fuer-die-webseite/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/beitrag-fuer-die-webseite/","dg-note-properties":{}}
 ---
 
 # Wordpress-Account anlegen

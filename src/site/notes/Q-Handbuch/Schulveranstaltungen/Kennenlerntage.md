@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/kennenlerntage/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/kennenlerntage/","dg-note-properties":{}}
 ---
 
 # Kirchberg am Wechsel

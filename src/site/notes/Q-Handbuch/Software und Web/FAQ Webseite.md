@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/faq-webseite/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/faq-webseite/","dg-note-properties":{}}
 ---
 
 #### Für Eltern bzw. Erziehungsberechtigte

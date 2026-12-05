@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/formulare/"}
+{"dg-publish":true,"permalink":"/q-handbuch/formulare/","dg-note-properties":{}}
 ---
 
 -- Wie kann ich mich für **muttersprachlichen Unterricht** anmelden?  

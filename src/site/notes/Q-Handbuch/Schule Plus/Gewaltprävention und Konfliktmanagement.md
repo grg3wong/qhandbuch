@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schule-plus/gewaltpraevention-und-konfliktmanagement/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schule-plus/gewaltpraevention-und-konfliktmanagement/","dg-note-properties":{}}
 ---
 
 [[Q-Handbuch/Q-Handbuch\|Q-Handbuch]]

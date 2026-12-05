@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/kv/muendliche-matura-festsaal-aufbau-and-ablauf/"}
+{"dg-publish":true,"permalink":"/q-handbuch/kv/muendliche-matura-festsaal-aufbau-and-ablauf/","dg-note-properties":{}}
 ---
 
 ![Mündliche_Matura_Festsaal_Aufbau_1.png](/img/user/0%20Bilder/M%C3%BCndliche_Matura_Festsaal_Aufbau_1.png)

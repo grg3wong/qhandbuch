@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/unterricht-und-pausen/gangaufsicht-bzw-pausenaufsicht/"}
+{"dg-publish":true,"permalink":"/q-handbuch/unterricht-und-pausen/gangaufsicht-bzw-pausenaufsicht/","dg-note-properties":{}}
 ---
 
 - zu Beginn der Pause starten

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/1-nicht-veroeffentlicht/it/schluesselsystem-erdbergstrasse/"}
+{"dg-publish":true,"permalink":"/1-nicht-veroeffentlicht/it/schluesselsystem-erdbergstrasse/","dg-note-properties":{}}
 ---
 
 Firma: Glutz eAccess

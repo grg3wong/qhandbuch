@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/sokrates/eintragen-der-noten-der-wiederholungspruefungen/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/sokrates/eintragen-der-noten-der-wiederholungspruefungen/","dg-note-properties":{}}
 ---
 
 

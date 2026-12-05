@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/net-fx/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/net-fx/","dg-note-properties":{}}
 ---
 
 ist eine Prüfungsumgebung für Unterricht um

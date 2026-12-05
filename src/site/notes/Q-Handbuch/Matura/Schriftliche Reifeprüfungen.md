@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/matura/schriftliche-reifepruefungen/"}
+{"dg-publish":true,"permalink":"/q-handbuch/matura/schriftliche-reifepruefungen/","dg-note-properties":{}}
 ---
 
 # Vorbereitung

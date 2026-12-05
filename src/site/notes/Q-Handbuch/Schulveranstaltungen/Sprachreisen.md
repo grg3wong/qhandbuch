@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/sprachreisen/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/sprachreisen/","dg-note-properties":{}}
 ---
 
 * NW aller 8. RG-Klassen fährt nach Pula

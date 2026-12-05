@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/technik/drucker-und-kopierer/"}
+{"dg-publish":true,"permalink":"/q-handbuch/technik/drucker-und-kopierer/","dg-note-properties":{}}
 ---
 
 

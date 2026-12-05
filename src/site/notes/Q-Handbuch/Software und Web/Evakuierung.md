@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/evakuierung/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/evakuierung/","dg-note-properties":{}}
 ---
 
 bei Feueralarm udgl
@@ -9,7 +9,7 @@ bei Feueralarm udgl
    Bei Anwesenden, die sich am Sammelpunkt befinden: Sicher
    Bei Abwesenden, die auch schon bisher in WebUntis als fehlend erfasst wurden: Abwesend
    Ansonsten: Vermisst
-   ![WebUntis_Notfall_2.png|200](/img/user/0%20Bilder/WebUntis_Notfall_2.png)
+   ![WebUntis_Notfall_2.png\|200](/img/user/0%20Bilder/WebUntis_Notfall_2.png)
 4. Wenn alle erfasst wurden n/n (hier im Beispiel 13/13) dem Brandschutzbeauftragten der Schule melden, dass die Klasse erfasst wurde.
    ![[WebUntis_Notfall_1.png\|200]]
 5. Notfallinformation gibt es über das Chatsymbol rechts oben.

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/gesundheit-krankheit-abwesenheit/umgang-mit-sehbehinderung/"}
+{"dg-publish":true,"permalink":"/q-handbuch/gesundheit-krankheit-abwesenheit/umgang-mit-sehbehinderung/","dg-note-properties":{}}
 ---
 
 # Voraussetzung

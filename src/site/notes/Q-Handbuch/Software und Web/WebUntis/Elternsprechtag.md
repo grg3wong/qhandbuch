@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/web-untis/elternsprechtag/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/web-untis/elternsprechtag/","dg-note-properties":{}}
 ---
 
 # 1. Der Sprechtag auf der Startseite

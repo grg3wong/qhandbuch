@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/projekttage/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/projekttage/","dg-note-properties":{}}
 ---
 
 [[Q-Handbuch/Q-Handbuch\|Q-Handbuch]]

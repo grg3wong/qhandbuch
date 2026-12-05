@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/technik/schluesselsystem-erdbergstrasse/"}
+{"dg-publish":true,"permalink":"/q-handbuch/technik/schluesselsystem-erdbergstrasse/","dg-note-properties":{}}
 ---
 
 Firma: Glutz eAccess

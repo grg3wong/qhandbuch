@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/technik/fire-tv-sync-conflict-20261009-140911-gsaontz/"}
+{"dg-publish":true,"permalink":"/q-handbuch/technik/fire-tv-sync-conflict-20261009-140911-gsaontz/","dg-note-properties":{}}
 ---
 
 Im Chemiesaal und in der Expositur gibt es derzeit einen Testbetrieb mit einem Fire TV-Stick als Wiedergabelösung.

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/technik/kopierer-gross-und-klein/"}
+{"dg-publish":true,"permalink":"/q-handbuch/technik/kopierer-gross-und-klein/","dg-note-properties":{}}
 ---
 
 ### Scannen und Senden

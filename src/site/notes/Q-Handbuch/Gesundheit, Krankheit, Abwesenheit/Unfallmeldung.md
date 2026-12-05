@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/gesundheit-krankheit-abwesenheit/unfallmeldung/"}
+{"dg-publish":true,"permalink":"/q-handbuch/gesundheit-krankheit-abwesenheit/unfallmeldung/","dg-note-properties":{}}
 ---
 
 [Online-Formular](https://www.bildung-wien.gv.at/service/Aktuells-Infomailing/News/-Elektronische-Unfallmeldung-AUVA.html ) zur Meldung von Unfällen von Schüler/innen, Lehrpersonen und Verwaltungsbediensteten

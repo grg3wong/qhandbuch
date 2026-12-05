@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/technik/raeume/r310-wlan-beamer/"}
+{"dg-publish":true,"permalink":"/q-handbuch/technik/raeume/r310-wlan-beamer/","dg-note-properties":{}}
 ---
 
 **Raum 310 – Wireless mit Beamer verbinden**

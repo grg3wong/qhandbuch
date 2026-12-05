@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/sokrates/sokrates-login/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/sokrates/sokrates-login/","dg-note-properties":{}}
 ---
 
 1. über die Schulwebseite unter "Links & Media" oder diesen [Link](https://www.sokrates-bund.at/SOKB/idpSelection.do?actionDo=new)  

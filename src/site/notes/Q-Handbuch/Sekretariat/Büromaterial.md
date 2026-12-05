@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/sekretariat/bueromaterial/"}
+{"dg-publish":true,"permalink":"/q-handbuch/sekretariat/bueromaterial/","dg-note-properties":{}}
 ---
 
 im Sekretariat gibt es

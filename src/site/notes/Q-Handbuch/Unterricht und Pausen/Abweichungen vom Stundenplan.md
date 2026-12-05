@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/unterricht-und-pausen/abweichungen-vom-stundenplan/"}
+{"dg-publish":true,"permalink":"/q-handbuch/unterricht-und-pausen/abweichungen-vom-stundenplan/","dg-note-properties":{}}
 ---
 
 1. Einmeldungen

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/unterricht-und-pausen/pultteiler/"}
+{"dg-publish":true,"permalink":"/q-handbuch/unterricht-und-pausen/pultteiler/","dg-note-properties":{}}
 ---
 
 sind über [[Q-Handbuch/Software und Web/WebUntis/WebUntis\|WebUntis]] unter https://klio.webuntis.com/book-resource zu buchen.

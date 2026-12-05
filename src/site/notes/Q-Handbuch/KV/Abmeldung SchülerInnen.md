@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/kv/abmeldung-schueler-innen/"}
+{"dg-publish":true,"permalink":"/q-handbuch/kv/abmeldung-schueler-innen/","dg-note-properties":{}}
 ---
 
 * Rückgabe von Notebook

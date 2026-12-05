@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/pruefungskalender/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/pruefungskalender/","dg-note-properties":{}}
 ---
 
 Eintragen von Schularbeiten und Tests in [[Q-Handbuch/Software und Web/WebUntis/WebUntis\|WebUntis]] unter Unterricht > Prüfungskalender

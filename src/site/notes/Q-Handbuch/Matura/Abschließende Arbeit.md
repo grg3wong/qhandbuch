@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/matura/abschliessende-arbeit/"}
+{"dg-publish":true,"permalink":"/q-handbuch/matura/abschliessende-arbeit/","dg-note-properties":{}}
 ---
 
 Infos von Fortbildung am 06.11.2024 ([PH-O](https://www.ph-online.ac.at/ph-bgld/ee/ui/ca2/app/desktop/#/slc.tm.cp/student/courses/221811?$ctx=design=ca&$scrollTo=toc_overview))

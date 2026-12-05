@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/technik/fire-tv/"}
+{"dg-publish":true,"permalink":"/q-handbuch/technik/fire-tv/","dg-note-properties":{}}
 ---
 
 Im Chemiesaal und in der Expositur gibt es derzeit einen Testbetrieb mit einem Fire TV-Stick als Wiedergabelösung.

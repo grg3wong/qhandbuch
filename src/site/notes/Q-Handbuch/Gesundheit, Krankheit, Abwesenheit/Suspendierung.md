@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/gesundheit-krankheit-abwesenheit/suspendierung/"}
+{"dg-publish":true,"permalink":"/q-handbuch/gesundheit-krankheit-abwesenheit/suspendierung/","dg-note-properties":{}}
 ---
 
 https://www.bmb.gv.at/Themen/schule/beratung/os/faq/suspendierungsbegleitung.html

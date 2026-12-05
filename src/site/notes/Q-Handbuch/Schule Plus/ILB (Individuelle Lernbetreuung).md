@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schule-plus/ilb-individuelle-lernbetreuung/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schule-plus/ilb-individuelle-lernbetreuung/","dg-note-properties":{}}
 ---
 
 Alle Oberstufenschüler/innen haben im Zuge einer Frühwarnung die Möglichkeit, bei einer der angeführten Lehrpersonen, um individuelle Lernbegleitung anzufragen.

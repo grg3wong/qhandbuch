@@ -1,8 +1,9 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/edu-suite/fruehwarnungen-in-edu-flow-aussenden/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/edu-suite/fruehwarnungen-in-edu-flow-aussenden/","dg-note-properties":{}}
 ---
 
 vorher [[Q-Handbuch/Software und Web/Sokrates/Frühwarnung in Sokrates erstellen\|Frühwarnung in Sokrates erstellen]]
+
 Formulare
 \>Schulweite 
 \> Frühwarnungen 

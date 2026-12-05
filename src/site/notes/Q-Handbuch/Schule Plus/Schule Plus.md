@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schule-plus/schule-plus/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schule-plus/schule-plus/","dg-note-properties":{}}
 ---
 
 #### Prozessverantwortlich:
@@ -13,7 +13,7 @@ Diese Fähig- und Fertigkeiten werden in unterschiedlichen Formaten entwickelt u
 * #Schulärztin
 * #Jugendcoach
 * #Peercoaches
-* [Peermediatorinnen](Peermediation.md)
+* [[Q-Handbuch/Schule Plus/Peermediation\|Peermediatorinnen]]
 * [Geko-Team](Gewaltprävention und Konfliktmanagement)
 * #Bildungsberaterinnen
 * #KV der 5. – 8. Schulstufe

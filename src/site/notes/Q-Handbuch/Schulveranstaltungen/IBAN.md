@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/iban/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/iban/","dg-note-properties":{}}
 ---
 
 

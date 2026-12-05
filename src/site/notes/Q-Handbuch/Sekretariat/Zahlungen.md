@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/sekretariat/zahlungen/"}
+{"dg-publish":true,"permalink":"/q-handbuch/sekretariat/zahlungen/","dg-note-properties":{}}
 ---
 
 BAWAG im November 2026:

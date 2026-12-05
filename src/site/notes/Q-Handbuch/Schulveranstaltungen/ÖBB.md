@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/oe-bb/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/oe-bb/","dg-note-properties":{}}
 ---
 
 - Ich mache eine Exkursion mit dem Zug. Kann ich Plätze servieren?  

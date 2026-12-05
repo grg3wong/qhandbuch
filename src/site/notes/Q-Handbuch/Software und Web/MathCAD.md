@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/math-cad/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/math-cad/","dg-note-properties":{}}
 ---
 
 - Installationsdatei (https://www.grg3.at/mathcad10 969,5 MB)

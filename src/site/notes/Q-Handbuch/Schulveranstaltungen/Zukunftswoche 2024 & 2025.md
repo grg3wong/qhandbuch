@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/zukunftswoche-2024-and-2025/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/zukunftswoche-2024-and-2025/","dg-note-properties":{}}
 ---
 
 Vorjahresliste in Teams gespostet ⁠[grg3.at/zukunftsplanung](https://www.grg3.at/zukunftsplanung "https://www.grg3.at/zukunftsplanung")

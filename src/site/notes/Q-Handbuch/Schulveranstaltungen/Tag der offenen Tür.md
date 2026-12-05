@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/tag-der-offenen-tuer/"}
+{"dg-publish":true,"permalink":"/q-handbuch/schulveranstaltungen/tag-der-offenen-tuer/","dg-note-properties":{}}
 ---
 
 [[Q-Handbuch/Q-Handbuch\|Q-Handbuch]]

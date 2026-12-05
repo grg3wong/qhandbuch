@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/daten-and-statistik/statistik-schulatlas-202324/"}
+{"dg-publish":true,"permalink":"/q-handbuch/daten-and-statistik/statistik-schulatlas-202324/","dg-note-properties":{}}
 ---
 
 https://www.statistik.at/atlas/schulen/

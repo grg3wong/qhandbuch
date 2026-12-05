@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/ticketsystem/"}
+{"dg-publish":true,"permalink":"/q-handbuch/software-und-web/ticketsystem/","dg-note-properties":{}}
 ---
 
 Für Meldung von Störungen, Schäden udgl.
