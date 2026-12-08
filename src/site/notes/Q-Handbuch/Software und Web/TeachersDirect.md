@@ -3,47 +3,36 @@
 ---
 
 über https://teachersdirect.bildung.gv.at oder das Bildungsportal
-## Funktionalität: Anträge – Formulare Jänner 2026
+## Funktionalität: Anträge
+Stand: Dezember 2026
 ### Abwesenheiten und Freistellungen
 - Ansuchen für einen Kur- bzw. Rehabilitationsaufenthalt
 - Ansuchen um Sonderurlaub
 - Beantragung Karenz gem. MSchG/VKG
+- Dienstfreistellung Begleitung von Kindern bei Reha-Aufenthalt
+- Familienhospizfreistellung
+- Frühkarenzurlaub
 - Karenzurlaub
+- Meldung eines Dienstunfalls
 - Sabbatical
+- Vorzeitige Beendigung der Karenz
 ### Dienstverhältnis
 - Ansuchen um Weiterverwendung
 - Antrag um Versetzung
+- Aufschub des Übertritts in den Ruhestand (pragm. Bedienstete)
+- Beendigung Dienstverhältnis (einverst. Lösung, Kündigung, Austritt)
 - Herabsetzung der regelm. Wochendienstzeit
 - Meldung einer Nebenbeschäftigung/Nebentätigkeit
-- Ruhestand/Pension
-- Zeitkonto
 ### Stammdaten und Familienangelegenheiten
-- Bankverbindung
 - Kinderzuschuss
 - Meldung der Geburt eines Kindes
 - Meldung einer Schwangerschaft
+- Namensänderung
 - Personenstandsänderung
-- Wohnsitzänderung
 ### Sonstige Ansuchen
 - Ansuchen um Geldaushilfe
 - Antrag Pendlerpauschale, Pendlereuro und Fahrtkostenzuschuss
-## Funktionalität: Anträge – Ausbaustufe 
-### Abwesenheiten und Freistellungen
-- Frühkarenzurlaub
-- Krankmeldung
-- Meldung eines Dienstunfalls
-- Pflegefreistellung
-- Urlaubsansuchen
-- Vorzeitige Beendigung Karenz
-### Dienstverhältnis
-- Ansuchen IL/unbefristet
-- Induktionsphase
-- Kündigung
-- Mitverwendung
-### Stammdaten und Familienangelegenheiten
-- Namensänderung
-### Sonstige Ansuchen
-- Antrag Kostenersatz Bildschirmbrille, Schutzausrüstung
+- Zuschuss Bildschirmarbeitsplatzbrille
 ### Weitere
 - Weitere Anträge auf Wunsch der Bildungsdirektionen
 ## Support

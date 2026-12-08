@@ -7,9 +7,9 @@
 - Wie kann ich mich für die Abschließende Arbeit anmelden?  
     [Hier](https://www.grg3.at/wp-content/uploads/2019/04/Bewerbung-f%C3%BCr-die-vorwissenschaftliche-Arbeit.docx) gibt es Bewerbungsschreiben für die ABA**.
 * Wie kann ich mich für die Abschließende Arbeit abmelden?  
-  Schüler/innen der 7. Klassen müssen sich bis 15.01. bei der Direktion aktiv abmelden, ansonsten muss eine ABA geschrieben werden.
+  Schüler/innen der 7. Klassen müssen sich bis 15.01. auf grg3.at/abawahl aktiv abmelden, ansonsten muss eine ABA geschrieben werden.
 - Wie kann ich mich für die **Matura** anmelden?  
-    [Hier](https://www.grg3.at/wp-content/uploads/2018/11/Anmeldung_Reifeprfung.pdf) ist das Anmeldeformular für die Anmeldung zum Haupttermin zur Reifeprüfung.
+    Wird über edu.FLOW ausgesendet.
 - Wie kann ich eine **Freistellung** für mein Kind beantragen?  
     Einen Tag kann der KV , bis zu einer Woche der Direktor, mehr als eine Woche kann nur die Bildungsdirektion freigeben. Mit diesem [Ansuchen](https://www.grg3.at/wp-content/uploads/2019/12/Ansuchen-Fernbleiben-schulpflichtige-Sch%C3%BClerInnen-002.pdf) zum Fernbleiben vom Unterricht kann mit Grundlage dieses [Erlass](https://www.grg3.at/wp-content/uploads/2019/12/ERLASS-Fernbleiben-vom-Unterricht.pdf) die Freistellung beantragt werden.
 - Wo finde ich eine neues Formular zum Entschuldigen von Fernbleiben des Unterrichts?  
